@@ -1,0 +1,52 @@
+{
+// Main {{{
+  "layer": "top",
+  "position": "top",
+  "modules-left": [ "hyprland/workspaces" ],
+  "modules-center": [ "mpd" ],
+  "modules-right": [ "wireplumber", "custom/sep", "battery", "custom/sep", "clock" ],
+  "height": 25,
+  "spacing": 1,
+// }}}
+
+// Plugins {{{ 
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "tooltip": false
+  },
+  "mpd": {
+    "format": "{stateIcon} {title} - {album} ({songPosition}|{queueLength})",
+    "format-disconnected": "",
+    "format-stopped": "",
+    "unknown-tag": "",
+    "interval": 5,
+    "server": "/home/rnb/.config/mpd/socket",
+    "tooltip": false,
+    "state-icons": {
+      "paused": ""
+    }
+  },
+  "wireplumber": {
+    "format": "Vol: {volume}%",
+    "format-muted": "",
+    "tooltip": false
+  },
+  "clock": {
+    "tooltip": false,
+    "format-alt": "{:%Y-%m-%d}",
+    "format": "{:%I:%M}"
+  },
+  "battery": {
+    "format": "Batt: {capacity}%",
+    "format-plugged": "Chrg: {capacity}%",
+    "format-charging": "Chrg: {capacity}%",
+    "format-full": "Idle",
+    "states": {
+      "critical": 15
+    }
+  },
+  "custom/sep": {
+    "format" : " | ",
+    "tooltip": false
+  }// }}}
+}

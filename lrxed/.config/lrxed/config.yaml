@@ -1,0 +1,183 @@
+theme:
+  accent:
+    fg: magenta
+  border-err:
+    fg: red
+  border-info:
+    fg: blue
+  border-warn:
+    fg: yellow
+  button-active:
+    fg: blue
+    bg: black
+  button-inactive:
+    bg: black
+  cursorline:
+    bg: black
+  inactive:
+    fg: black
+  lyrics-line:
+    bold: true
+  text-secondary:
+    fg: dark-gray
+  title:
+    fg: magenta
+    bold: true
+  file-browser-parent-directory:
+    fg: green
+  file-browser-directory:
+    fg: blue
+  file-browser-file:
+    fg: reset
+    bg: reset
+    bold: false
+    italic: false
+  file-browser-highlight-directory:
+    fg: black
+    bg: blue
+  file-browser-highlight-file:
+    fg: black
+    bg: white
+keys:
+  global:
+    quit:
+      key: q
+    confirm:
+      key: Enter
+    cancel:
+      key: Esc
+    move-cursor-y:
+    - key: Up
+      amount: -1
+    - key: Down
+      amount: 1
+    - key: k
+      amount: -1
+    - key: j
+      amount: 1
+    move-cursor-x:
+    - key: h
+      amount: -1
+    - key: l
+      amount: 1
+    - key: Left
+      amount: -1
+    - key: Right
+      amount: 1
+    set-cursor-y:
+    - key: G
+      'y': 65535
+    - key: g
+      'y': 0
+    set-cursor-x:
+    - key: End
+      x: 65535
+    - key: $
+      x: 65535
+    - key: _
+      x: 0
+    - key: Home
+      x: 0
+    view-keys:
+      key: '?'
+  confirm-box:
+    cancel:
+      key: c
+    'yes':
+      key: 'y'
+    'no':
+      key: 'n'
+  scrollable-popup: {}
+  editor:
+    save:
+      key: C-w
+    cursor-to-playing:
+      key: t
+    cursor-to-playing-line:
+      key: T
+    seek-relative:
+    - key: '0'
+      progress: 0.0
+    - key: '1'
+      progress: 0.1
+    - key: '2'
+      progress: 0.2
+    - key: '3'
+      progress: 0.3
+    - key: '4'
+      progress: 0.4
+    - key: '5'
+      progress: 0.5
+    - key: '6'
+      progress: 0.6
+    - key: '7'
+      progress: 0.7
+    - key: '8'
+      progress: 0.8
+    - key: '9'
+      progress: 0.9
+    seek-backwards:
+      key: H
+      seconds: 5.0
+    seek-forwards:
+      key: L
+      seconds: 5.0
+    seek-to-cursor:
+      key: f
+    seek-to-cursor-line:
+      key: F
+    toggle-pause:
+      key: p
+    change-volume:
+    - key: '}'
+      percentage: 1
+    - key: '['
+      percentage: -10
+    - key: ']'
+      percentage: 10
+    - key: '{'
+      percentage: -1
+    change-speed:
+    - key: '-'
+      percentage: -5
+    - key: '+'
+      percentage: 5
+    reset-speed:
+      key: =
+    undo:
+      key: u
+    redo:
+      key: C-r
+    sync-timestamp:
+      key: Space
+    adjust-timestamp:
+    - key: c
+      centis: 1
+    - key: C
+      centis: -1
+    - key: d
+      centis: 10
+    - key: D
+      centis: -10
+    - key: s
+      centis: 100
+    - key: S
+      centis: -100
+    open-in-editor:
+      key: I
+  file-browser:
+    leave-directory:
+    - key: Left
+    - key: h
+    - key: Esc
+    open-file-or-directory:
+    - key: l
+    - key: Enter
+    - key: Right
+settings:
+  scrolloff: 8
+  default-path: null
+  replace-txt-file-on-save: false
+  notification-timeout: 5.0
+  sync-offset: 0.0
+

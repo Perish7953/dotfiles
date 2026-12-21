@@ -1,0 +1,19 @@
+font=Ubuntu Nerd Font Regular Light 12
+#background-color=#1e1e2e
+text-color=#cad5f6
+outer-margin=5
+border-radius=5
+border-size=1
+border-color=#cad5f6
+[urgency=low]
+background-color=#2e3440
+default-timeout=3000
+
+[urgency=normal]
+background-color=#3b4252
+default-timeout=5000
+
+[urgency=critical]
+background-color=#bf616a
+default-timeout=0
+

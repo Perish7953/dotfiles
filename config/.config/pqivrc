@@ -1,0 +1,28 @@
+[options]
+sort=1
+#browse=1
+max-depth=1
+hide-info-box=1
+lazy-load=1
+thumbnail-size=256x256
+#box-colors=#000000:#c6d0f5
+
+[keybindings]
+
+\[ { goto_file_byindex(0); }
+\] { goto_file_byindex(0); goto_file_relative(-1); }
+
+c { command(echo -n $1 | wl-copy); }
+D { command(rm $1); }
+
+/ { jump_dialog(); }
+
+h { shift_x(-50); }
+j { shift_y(50); }
+k { shift_y(-50); }
+l { shift_x(50); }
+
+@MONTAGE { h { montage_mode_shift_x(-1); } }
+@MONTAGE { j { montage_mode_shift_y(1); } }
+@MONTAGE { k { montage_mode_shift_y(-1); } }
+@MONTAGE { l { montage_mode_shift_x(1); } }
