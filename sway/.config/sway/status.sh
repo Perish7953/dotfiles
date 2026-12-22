@@ -23,6 +23,6 @@ while true; do
   esac
 
 
-  echo "${song}  <span color='#6e6a86'>|</span>  Batt: ${batt}%  <span color='#6e6a86'>|</span>  ${dt}"
+  echo "${song} <span color='#6e6a86'>|</span> Batt: ${batt}% <span color='#6e6a86'>|</span> ${dt}"
   sleep 1
 done

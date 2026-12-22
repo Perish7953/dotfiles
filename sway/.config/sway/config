@@ -9,6 +9,7 @@ output eDP-1 {
   mode 1920x1080@60hz
   position 0,0
   scale 1.33
+  enable
 }
 
 output HDMI-A-1 {
@@ -16,6 +17,7 @@ output HDMI-A-1 {
   mode 2560x1440@60hz
   position 0,0
   scale 1.25
+  disable
 }
 
 # }}}
