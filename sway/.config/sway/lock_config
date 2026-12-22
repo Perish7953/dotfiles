@@ -1,8 +1,6 @@
-image=~/.config/hypr/wallpapers/red_moon.jpg
+image=~/.config/hypr/wallpapers/red_moon_lock.jpg
 scaling=fill
-show-failed-attempts
-ring-color=#ea9a97
 ignore-empty-password
 indicator-caps-lock
-font=Ubuntu Nerd Font
-font-size=14
+font=JetBrainsMonoNF
+font-size=25
