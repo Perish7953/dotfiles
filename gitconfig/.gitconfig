@@ -1,14 +1,7 @@
 [user]
 	name = Perish7953
 	email = parikshitksp@gmail.com
-  signingkey = $HOME/.ssh/github
 [init]
 	defaultBranch = main
 [pull]
   rebase = true
-[commit]
-  gpgsign = true
-[url "ssh://git@github.com/"]
-  insteadOf = https://github.com/
-[gpg]
-  format = ssh
