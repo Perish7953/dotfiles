@@ -5,3 +5,12 @@
 	defaultBranch = main
 [pull]
   rebase = true
+[alias]
+  st = status
+  cm = commit -m
+  p = push
+  pf = push --force-with-lease
+  wa = worktree add
+  wl = worktree list
+  wd = worktree remove
+  pretty = log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short
