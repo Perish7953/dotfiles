@@ -27,11 +27,11 @@ hl.monitor({
 --- AUTOSTART {{{
 
 hl.on("hyprland.start", function () 
-  hl.exec_cmd("wl-paste --type image --watch cliphist store")
-  hl.exec_cmd("wl-paste --type text --watch cliphist store")
-  hl.exec_cmd("waybar & hyprpaper & hypridle")
-  hl.exec_cmd("foot --server")
-  -- hl.exec_cmd("kitty -1 --start-as=hidden")
+  -- hl.exec_cmd("wl-paste --type image --watch cliphist store & wl-paste --type text --watch cliphist store")
+  hl.exec_cmd("clipse -listen")
+
+  hl.exec_cmd("waybar & hyprpaper")
+  hl.exec_cmd("kitty -1 --start-as=hidden")
   -- hl.exec_cmd("pidof emacs || emacs --daemon")
 end)
 
@@ -77,15 +77,14 @@ hl.config({
 -- }}}
 
 --- VARIABLES {{{
-
-local terminal    = "footclient"
-local fileManager = "kitty --class ranger -e ranger"
-local menu        = "rofi -show combi"
-local clipboard   = "cliphist list | rofi -dmenu -display-columns 2 -p 'Clipboard'| cliphist decode | wl-copy"
-local shutdown    = "command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"
-local editor      = "emacsclient -nc --alternate-editor='foot -a neovim nvim'"
-local shot  = "grim -g "$(slurp)" - | swappy -f -"
--- local editor      = "emacsclient -nc --alternate-editor='kitty --class neovim -e nvim'"
+  
+local term = "footclient"
+local menu = "rofi -show combi"
+-- local clip = "cliphist list | rofi -dmenu -display-columns 2 -p 'Clipboard'| cliphist decode | wl-copy"
+local clip = "'kitty --class clipse -e clipse', { float = true, size = { 622, 652 }, stay_focused = true }"
+local shut = "command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"
+local shot = "grim -g '$(slurp)' - | wl-copy"
+local edit = "emacsclient -nc --alternate-editor='kitty --class neovim -e nvim'"
 
 hl.env("XCURSOR_SIZE", "20")
 hl.env("XCURSOR_THEME", "Capitaine")
@@ -97,7 +96,7 @@ hl.env("QT_QPA_PLATFORMTHEME", "gtk3")
 
 --- KEYBINDINGS {{{
 
-hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd(shutdown))
+hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd(shut))
 hl.bind("SUPER + W"        , hl.dsp.window.close())
 hl.bind("SUPER + F"        , hl.dsp.window.fullscreen())
 hl.bind("SUPER + T"        , hl.dsp.window.float({ action = "toggle" }))

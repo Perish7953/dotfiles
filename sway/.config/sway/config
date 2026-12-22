@@ -22,17 +22,9 @@ output HDMI-A-1 {
 
 # - Autostart {{{
 
-# exec kitty -1 --start-as=hidden
-exec wl-paste --type image --watch cliphist store
-exec wl-paste --type text --watch cliphist store
-exec foot --server
-#exec waybar
-#exec swayidle -w \
-#  timeout 300 'swaylock -f -C ~/.config/sway/lock_config' \
-#  timeout 600 'swaymsg "output * power off"' \
-#       resume 'swaymsg "output * power on"' \
-#  before-sleep 'swaylock -f -C ~/.config/sway/lock_config'
-
+exec kitty -1 --start-as=hidden
+# exec wl-paste --type image --watch cliphist store & wl-paste --type text --watch cliphist store
+exec clipse -listen
 
 
 # }}}
@@ -69,14 +61,14 @@ input type:keyboard {
 
 # - Variables {{{
 
-set $mod  Mod4
-# set $term kitty -1
-set $term footclient
-set $menu rofi -show combi
-set $lock swaylock -f -C ~/.config/sway/lock_config
-set $edit emacsclient -nc --alternate-editor='foot -a neovim nvim'
-set $clip cliphist list | rofi -dmenu -display-columns 2 -p 'Clipboard'| cliphist decode | wl-copy
-set $shot grim -g "$(slurp)" - | tee ~/screenshot_$(date +%Y-%m-%d_%H-%M-%S).png | wl-copy
+set $mod   Mod4
+set $term  kitty -1
+set $menu  rofi -show combi
+set $lock  swaylock -f -C ~/.config/sway/lock_config
+set $edit  emacsclient -nc --alternate-editor='foot -a neovim nvim'
+set $shot  grim -g "$(slurp)" - | wl-copy
+set $clip  kitty --class clipse -e clipse
+# set $clip  cliphist list | rofi -dmenu -display-columns 2 -p 'Clipboard'| cliphist decode | wl-copy
 
 # }}}
 
@@ -84,7 +76,7 @@ set $shot grim -g "$(slurp)" - | tee ~/screenshot_$(date +%Y-%m-%d_%H-%M-%S).png
 
     bindsym $mod+Shift+q exec swaymsg exit
     bindsym $mod+Control+r reload
-    bindsym $mod+w kill
+    bindsym $mod+q kill
     bindsym $mod+f fullscreen
     bindsym $mod+t floating toggle
     bindsym $mod+c move position center
@@ -159,8 +151,9 @@ set $shot grim -g "$(slurp)" - | tee ~/screenshot_$(date +%Y-%m-%d_%H-%M-%S).png
 
 # - Rules {{{
 
-for_window [app_id="mpv"] floating enable, resize set 70 ppt 70 ppt
-for_window [class="Pqiv"] floating enable, move position center
+for_window [app_id="mpv"]    floating enable, move position center, resize set 70 ppt 70 ppt
+for_window [class="Pqiv"]    floating enable, move position center
+for_window [app_id="clipse"] floating enable, move position center, resize set 45 ppt 80 ppt
 
 include /etc/sway/config.d/*
 

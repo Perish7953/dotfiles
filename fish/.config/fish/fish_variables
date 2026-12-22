@@ -1,4 +1,4 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
 SETUVAR fish_greeting:\x1d
-SETUVAR fish_user_paths:/home/rnb/\x2espicetify\x1e/home/rnb/\x2elocal/bin\x1e/home/rnb/\x2ecargo/bin
+SETUVAR fish_user_paths:/home/rnb/\x2ecargo/bin\x1e/home/rnb/\x2elocal/bin

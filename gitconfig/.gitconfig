@@ -1,8 +1,8 @@
 [user]
-	name = Perish7953
-	email = parikshitksp@gmail.com
+  name = Perish7953
+  email = parikshitksp@gmail.com
 [init]
-	defaultBranch = main
+  defaultBranch = main
 [pull]
   rebase = true
 [alias]

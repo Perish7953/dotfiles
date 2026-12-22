@@ -6,6 +6,7 @@ hide-info-box=1
 lazy-load=1
 thumbnail-size=256x256
 #box-colors=#000000:#c6d0f5
+font=JetBrainsMonoNF Medium
 
 [keybindings]
 

@@ -1,0 +1,8 @@
+fish/.config/fish/env.fish
+fish/.config/fish/fish_variables
+fish/.config/fish/conf.d/*
+
+clipse/.config/clipse/tmp_files
+clipse/.config/clipse/clipboard_history.json
+clipse/.config/clipse/clipse.log
+clipse/.config/clipse/custom_theme.json
