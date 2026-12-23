@@ -55,6 +55,8 @@ vim.keymap.set('n', '<leader>n', ':Ex<CR>')
 
 vim.keymap.set('n', '<leader>ts', ':lua vim.treesitter.start()<CR>')
 
+vim.keymap.set('n', 'K'  , 'i<CR><Esc>k$')
+
 -- }}}
 
 -- Plugins {{{

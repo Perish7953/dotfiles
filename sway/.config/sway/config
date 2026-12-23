@@ -69,7 +69,7 @@ set $menu  rofi -show combi
 set $lock  swaylock -f -C ~/.config/sway/lock_config
 set $edit  emacsclient -nc --alternate-editor='foot -a neovim nvim'
 set $shot  grim -g "$(slurp)" - | wl-copy
-set $clip  kitty --class clipse -e clipse
+set $clip  kitty -1 --class clipse -e clipse
 # set $clip  cliphist list | rofi -dmenu -display-columns 2 -p 'Clipboard'| cliphist decode | wl-copy
 
 # }}}

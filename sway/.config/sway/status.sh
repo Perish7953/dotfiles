@@ -2,27 +2,35 @@
 
 while true; do
 
-  batt=$(cat /sys/class/power_supply/BAT0/capacity 2>/dev/null | head -n1)
-  dt=$(date +'%I:%M ')
+  mympc="mpc --host=$HOME/.config/mpd/socket"
 
-  #if [[ $(mpc --host=$HOME/.config/mpd/socket status '[%state%]') == playing ]]; then
-  #  song="$(mpc --host=$HOME/.config/mpd/socket current -f '%title% - %albumartist%')"
-  #elif [[ $(mpc --host=$HOME/.config/mpd/socket status '[%state%]') == paused ]]; then
-  #  song=" $(mpc --host=$HOME/.config/mpd/socket current -f '%title% - %albumartist%')"
-  #else
-  #  song=""
-  #fi
-
-  case "$(mpc --host=$HOME/.config/mpd/socket status '[%state%]')" in
+  case "$($mympc status '[%state%]')" in
     "playing")
-      song="$(mpc --host=$HOME/.config/mpd/socket current -f '%title% - %albumartist%')" ;;
+      song="$($mympc current -f '%title% - %album%') $($mympc status '(%songpos%#|%length%)') <span color='#6e6a86'>|</span> " ;;
     "paused")
-      song=" $(mpc --host=$HOME/.config/mpd/socket current -f '%title% - %albumartist%')" ;;
+      song=" $($mympc current -f '%title% - %album%') $($mympc status '(%songpos%#|%length%)') <span color='#6e6a86'>|</span> " ;;
     *)
       song="" ;;
   esac
 
 
-  echo "${song} <span color='#6e6a86'>|</span> Batt: ${batt}% <span color='#6e6a86'>|</span> ${dt}"
+  case "$(cat /sys/class/power_supply/BAT0/status)" in
+    "Charging")
+      batt="Chrg: $(cat /sys/class/power_supply/BAT0/capacity 2>/dev/null | head -n1)% <span color='#6e6a86'>|</span>" ;;
+    *)
+      batt="Batt: $(cat /sys/class/power_supply/BAT0/capacity 2>/dev/null | head -n1)% <span color='#6e6a86'>|</span>" ;;
+  esac
+
+
+  if echo $(wpctl get-volume @DEFAULT_AUDIO_SINK@) | grep -q "MUTED"; then
+    vol=""
+  else
+    vol="Vol: $(wpctl get-volume @DEFAULT_AUDIO_SINK@ | awk '{print int($2 * 100) "%"}') <span color='#6e6a86'>|</span> "
+  fi
+
+
+  dt=" $(date +'%I:%M ')"
+
+  echo "${song}${vol}${batt}${dt}"
   sleep 1
 done

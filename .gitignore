@@ -6,3 +6,11 @@ clipse/.config/clipse/tmp_files
 clipse/.config/clipse/clipboard_history.json
 clipse/.config/clipse/clipse.log
 clipse/.config/clipse/custom_theme.json
+
+mpd/.config/mpd/playlists
+mpd/.config/mpd/db
+mpd/.config/mpd/log
+mpd/.config/mpd/pid
+mpd/.config/mpd/socket
+mpd/.config/mpd/state
+mpd/.config/mpd/sticker.sql

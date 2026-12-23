@@ -78,10 +78,10 @@ hl.config({
 
 --- VARIABLES {{{
   
-local term = "footclient"
+local term = "kitty -1"
 local menu = "rofi -show combi"
 -- local clip = "cliphist list | rofi -dmenu -display-columns 2 -p 'Clipboard'| cliphist decode | wl-copy"
-local clip = "'kitty --class clipse -e clipse', { float = true, size = { 622, 652 }, stay_focused = true }"
+local clip = "kitty -1 --class clipse -e clipse"
 local shut = "command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"
 local shot = "grim -g '$(slurp)' - | wl-copy"
 local edit = "emacsclient -nc --alternate-editor='kitty --class neovim -e nvim'"
@@ -224,6 +224,20 @@ hl.window_rule({
    float  = true,
    center = true,
    size  = { "monitor_w * 0.9", "monitor_h * 0.8" },
+})
+
+hl.window_rule({
+   name  = "clipse",
+   match = { class = "^(clipse)$" },
+   float  = true,
+   center = true,
+   size  = { "monitor_w * 0.45", "monitor_h * 0.8" },
+})
+
+hl.window_rule({
+   name  = "float_everything_center",
+   match = { float = true },
+   center = true,
 })
 
 -- }}}
