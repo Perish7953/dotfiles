@@ -27,8 +27,8 @@ hl.monitor({
 --- AUTOSTART {{{
 
 hl.on("hyprland.start", function () 
-  -- hl.exec_cmd("wl-paste --type image --watch cliphist store & wl-paste --type text --watch cliphist store")
-  hl.exec_cmd("clipse -listen")
+  hl.exec_cmd("wl-paste --type image --watch cliphist store & wl-paste --type text --watch cliphist store")
+  -- hl.exec_cmd("clipse -listen")
 
   hl.exec_cmd("waybar & hyprpaper")
   hl.exec_cmd("kitty -1 --start-as=hidden")
@@ -80,10 +80,10 @@ hl.config({
   
 local term = "kitty -1"
 local menu = "rofi -show combi"
--- local clip = "cliphist list | rofi -dmenu -display-columns 2 -p 'Clipboard'| cliphist decode | wl-copy"
-local clip = "kitty -1 --class clipse -e clipse"
+local clip = "cliphist list | rofi -dmenu -display-columns 2 -p 'Clipboard' -show-icons | cliphist decode | wl-copy"
+-- local clip = "kitty -1 --class clipse -e clipse"
 local shut = "command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"
-local shot = "grim -g '$(slurp)' - | wl-copy"
+local shot = 'grim -g "$(slurp)" - | wl-copy'
 local edit = "emacsclient -nc --alternate-editor='kitty --class neovim -e nvim'"
 
 hl.env("XCURSOR_SIZE", "20")

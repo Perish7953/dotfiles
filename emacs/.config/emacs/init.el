@@ -36,6 +36,10 @@
 ;;(set-face-attribute 'font-lock-variable-name-face nil :foreground "#00d3d0" :weight 'bold)
 ;;(set-face-attribute 'font-lock-variable-use-face nil :foreground "#76afbf" :weight 'bold)
 (custom-set-faces
+ ;; custom-set-faces was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
  '(org-document-title ((t (:height 1.0 :weight bold :slant italic))))
  '(org-level-1 ((t (:height 1.8 :weight bold))))
  '(org-level-2 ((t (:height 1.6 :weight bold))))
@@ -67,8 +71,8 @@
 (global-display-line-numbers-mode t)
 (setq scroll-margin 5
       display-line-numbers-width-start t
-      scroll-conservatively 10000
       ;; display-line-numbers-type 'relative
+      scroll-conservatively 10000
       initial-scratch-message ";; Welcome to EViLMacs\n\n"
       make-backup-files nil
       auto-save-default nil
@@ -87,8 +91,9 @@
 ;; (keymap-global-set "C-x c" '("Edit Config" . (lambda () (interactive) (find-file "~/.config/emacs/config.org"))))
 
 
-
-
+;; (use-package vundo
+;;              :ensure t)
+;;
 ;; (use-package vertico
 ;;              :ensure t
 ;;              :init

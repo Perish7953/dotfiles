@@ -14,3 +14,11 @@ mpd/.config/mpd/pid
 mpd/.config/mpd/socket
 mpd/.config/mpd/state
 mpd/.config/mpd/sticker.sql
+
+nvim/.config/nvim/nvim-pack-lock.json
+
+beets/.config/beets/musiclibrary.db
+beets/.config/beets/state.pickle
+
+emacs/.config/emacs/eln-cache
+emacs/.config/emacs/elpa

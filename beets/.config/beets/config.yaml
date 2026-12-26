@@ -1,0 +1,15 @@
+directory: ~/Music
+library: ~/.config/beets/musiclibrary.db
+import:
+  move: yes
+
+plugins:
+  - musicbrainz
+  - zero
+  - scrub
+  - fromfilename
+
+zero:
+  auto: yes
+  update_database: true
+  keep_fields: title artist albumartist album track year month day original_year original_month original_day

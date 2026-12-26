@@ -10,7 +10,7 @@ alias mv="mv -i"
 alias vi="nvim"
 alias ssh="kitty +kitten ssh"
 alias icat="kitty +kitten icat"
-alias flaccleanup='metaflac --remove-tag="ALBUM ARTIST" --remove-tag="ALBUM_ARTIST" --remove-tag="ALBUM_ARTISTS" --remove-tag="ALBUMARTISTS" --remove-tag="ARTISTS" --remove-tag="MUSICBRAINZ_ALBUMCOMMENT" --remove-tag="YEAR" --remove-tag="TRACK" --remove-tag="ORIGINALDATE" --remove-tag="DATE"'
+alias flaccleanup='metaflac --remove-tag="ALBUM ARTIST" --remove-tag="ALBUM_ARTIST" --remove-tag="ALBUM_ARTISTS" --remove-tag="ALBUMARTISTS" --remove-tag="ARTISTS" --remove-tag="MUSICBRAINZ_ALBUMCOMMENT" --remove-tag="YEAR" --remove-tag="TRACK" --remove-tag="ORIGINALDATE" --remove-tag="DATE" --dont-use-padding'
 alias aria2='aria2c -x 16 -s 1000 -j 1000'
 
 set -U fish_greeting
