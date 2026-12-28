@@ -62,19 +62,24 @@ vim.keymap.set('n', 'K'  , 'i<CR><Esc>k$')
 -- Plugins {{{
 
 vim.pack.add({ 
+  { src = 'https://github.com/saghen/blink.cmp', version = vim.version.range('1.*') },
+  { src = 'https://github.com/nvim-treesitter/nvim-treesitter', version = 'master' },
   'https://github.com/nvim-tree/nvim-web-devicons',
   'https://github.com/brenoprata10/nvim-highlight-colors',
   'https://github.com/nvim-lualine/lualine.nvim',
   'https://github.com/folke/which-key.nvim',
-  'https://github.com/nvim-treesitter/nvim-treesitter',
   'https://github.com/rose-pine/neovim',
-  { src = 'https://github.com/saghen/blink.cmp', version = vim.version.range('1.*') },
 })
 
 require('nvim-highlight-colors').setup()
 require('lualine').setup()
 require('which-key').setup({ preset = 'modern', delay = 1000 })
-require('nvim-treesitter').install({ 'rust', 'ron', 'rasi', 'commonlisp', 'fish' })
+require('nvim-treesitter.configs').setup({
+  ensure_installed = { 'lua', 'markdown', 'commonlisp' },
+  sync_install = true,
+  auto_install = true,
+  highlight = { enable = true, additional_vim_regex_highlighting = false }
+})
 require('rose-pine').setup()
 
 vim.cmd('colorscheme rose-pine-moon')
