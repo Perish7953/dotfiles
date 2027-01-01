@@ -1,7 +1,5 @@
 [Default Applications]
-
 application/epub+zip=bookokrat.desktop
-
 video/mp4=mpv.desktop
 video/3gpp=mpv.desktop
 video/3gpp2=mpv.desktop
@@ -400,6 +398,9 @@ text/x-xmi=org.neovim.nvim.desktop
 text/x-xslfo=org.neovim.nvim.desktop
 text/x.gcode=org.neovim.nvim.desktop
 text/xmcd=org.neovim.nvim.desktop
+x-scheme-handler/mailto=userapp-Thunderbird-HGU303.desktop
+x-scheme-handler/mid=userapp-Thunderbird-HGU303.desktop
+message/rfc822=userapp-Thunderbird-HGU303.desktop
 
 [Added Associations]
 x-scheme-handler/http=firefox.desktop;
@@ -412,3 +413,6 @@ application/x-extension-shtml=firefox.desktop;
 application/xhtml+xml=firefox.desktop;
 application/x-extension-xhtml=firefox.desktop;
 application/x-extension-xht=firefox.desktop;
+x-scheme-handler/mailto=userapp-Thunderbird-HGU303.desktop;
+x-scheme-handler/mid=userapp-Thunderbird-HGU303.desktop;
+message/rfc822=userapp-Thunderbird-HGU303.desktop;

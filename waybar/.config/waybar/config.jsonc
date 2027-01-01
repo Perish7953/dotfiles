@@ -45,8 +45,9 @@
       "critical": 15
     }
   },
+  "tray": {},
   "custom/sep": {
     "format" : " | ",
     "tooltip": false
-  }// }}}
+  }  // }}}
 }

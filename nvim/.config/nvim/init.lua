@@ -13,7 +13,7 @@ vim.o.expandtab = true
 vim.o.autoindent = true
 vim.o.smartindent = true
 vim.o.termguicolors = true
-vim.o.wrap = false
+vim.o.wrap = true
 vim.o.ignorecase = true
 vim.o.smartcase = true
 vim.o.wildmenu = false
@@ -61,7 +61,7 @@ vim.keymap.set('n', 'K'  , 'i<CR><Esc>k$')
 
 -- Plugins {{{
 
-vim.pack.add({ 
+vim.pack.add({
   { src = 'https://github.com/saghen/blink.cmp', version = vim.version.range('1.*') },
   { src = 'https://github.com/nvim-treesitter/nvim-treesitter', version = 'master' },
   'https://github.com/nvim-tree/nvim-web-devicons',
