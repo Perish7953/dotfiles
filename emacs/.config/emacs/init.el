@@ -78,6 +78,8 @@
       auto-save-default nil
       inhibit-startup-message t
       org-startup-indented t
+      find-file-visit-truename nil
+      vc-follow-symlinks nil
       org-hide-leading-stars t)
 (setq electric-pair-inhibit-predicate
       (lambda (c)

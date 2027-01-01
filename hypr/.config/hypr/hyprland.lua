@@ -32,7 +32,7 @@ hl.on("hyprland.start", function ()
 
   hl.exec_cmd("waybar & hyprpaper")
   hl.exec_cmd("kitty -1 --start-as=hidden")
-  -- hl.exec_cmd("pidof emacs || emacs --daemon")
+  hl.exec_cmd("pidof emacs || emacs --daemon")
 end)
 
 -- }}}
