@@ -2,18 +2,14 @@ fish/.config/fish/env.fish
 fish/.config/fish/fish_variables
 fish/.config/fish/conf.d/*
 
-clipse/.config/clipse/tmp_files
-clipse/.config/clipse/clipboard_history.json
-clipse/.config/clipse/clipse.log
-clipse/.config/clipse/custom_theme.json
-
-mpd/.config/mpd/playlists
-mpd/.config/mpd/db
-mpd/.config/mpd/log
-mpd/.config/mpd/pid
-mpd/.config/mpd/socket
-mpd/.config/mpd/state
-mpd/.config/mpd/sticker.sql
+media/.config/mpd/playlists
+media/.config/mpd/db
+media/.config/mpd/log
+media/.config/mpd/pid
+media/.config/mpd/socket
+media/.config/mpd/state
+media/.config/mpd/sticker.sql
+media/.config/mpv/input.conf
 
 nvim/.config/nvim/nvim-pack-lock.json
 
